@@ -92,6 +92,7 @@
   var counters = Array.prototype.slice.call(document.querySelectorAll('[data-count]'));
   var runCounter = function (el) {
     var target = parseInt(el.getAttribute('data-count'), 10);
+    el.textContent = '0';
     if (reduce) { el.textContent = target; return; }
     var start = null, dur = 1300, done = false;
     setTimeout(function () { if (!done) el.textContent = target; }, 2600);
