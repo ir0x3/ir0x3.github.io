@@ -68,11 +68,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 }
 .nav__links a:hover,.nav__links a.is-active{color:var(--text)}
 .nav__links a:hover::after,.nav__links a.is-active::after{transform:scaleX(1)}
-.nav__cta{
-  font-size:.85rem;padding:.6rem 1.1rem;border-radius:999px;border:1px solid var(--line);
-  color:var(--text);transition:border-color .3s var(--ease),background .3s var(--ease),color .3s var(--ease);
-}
-.nav__cta:hover{background:var(--accent);border-color:var(--accent);color:#04120f}
 .nav__toggle{display:none}
 
 /* ---------- hero ---------- */
@@ -345,7 +340,6 @@ ul,ol{margin:0;padding:0;list-style:none}
   }
   .nav__links.is-open{transform:none}
   .nav__links a{font-size:1.05rem}
-  .nav__cta{display:none}
   .nav__toggle{
     display:grid;gap:5px;margin-left:auto;background:none;border:0;padding:.6rem;cursor:pointer;
   }
