@@ -303,6 +303,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   transition:color .35s var(--ease),border-color .35s var(--ease);
 }
 .contact__mail:hover{color:var(--accent);border-color:var(--accent)}
+.contact__cv-row{margin-top:1.4rem}
 .contact__links{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:2.4rem}
 .contact__links li{
   border:1px solid var(--line);border-radius:12px;
