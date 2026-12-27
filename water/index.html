@@ -1,0 +1,295 @@
+<!doctype html>
+<!--
+  صفحة هبوط — توصيل مياه شرب (الدمام والمنطقة الشرقية)
+  كل ما هو مكتوب بين علامتي [ ] أو الظاهر بصيغة «...» أو XX هو مكان بديل يجب استبداله:
+  1) اسم المؤسسة            → مؤسسة ... لتوصيل المياه
+  2) رقم الجوال              → 05XXXXXXXX  (يجب تعديله في رابط الاتصال tel: وفي رابط واتساب wa.me)
+  3) حجم الصهريج             → ١٨٠٠٠ لتر
+  4) ساعات العمل             → يوميًا ٦:٠٠ ص – ١٠:٠٠ م
+  5) صورة الصهريج            → استبدل البلوك المعلَّم بـ PHOTO BLOCK بصورة حقيقية
+  لا تحتاج أي مكتبات خارجية: ملف واحد، بدون طلبات شبكة.
+-->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مؤسسة ... لتوصيل المياه | توصيل مياه شرب نقية في الدمام والخبر</title>
+<meta name="description" content="توصيل مياه شرب نقية إلى المنازل والمنشآت في الدمام والخبر والقطيف والأحساء والمدن الصناعية. توصيل في نفس اليوم. اتصل أو راسلنا على واتساب.">
+<meta name="theme-color" content="#0B63B0">
+<style>
+  :root{
+    --blue:#0B63B0;
+    --blue-dark:#084C87;
+    --blue-50:#F1F7FC;
+    --blue-line:#D8E6F3;
+    --wa:#1B9E4B;
+    --ink:#0F1B26;
+    --muted:#5A6B7A;
+    --line:#E4EDF5;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:#fff;
+    color:var(--ink);
+    font-family:"Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:560px;margin:0 auto;padding:0 18px}
+
+  /* ---------- Header ---------- */
+  .top{padding:16px 0 14px;border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:11px}
+  .mark{
+    width:42px;height:42px;flex:0 0 42px;border-radius:12px;
+    background:linear-gradient(180deg,#0F72C4,#084C87);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .mark svg{width:23px;height:23px;display:block}
+  .brand h1{
+    margin:0;font-size:18px;font-weight:800;letter-spacing:-.2px;line-height:1.35;
+  }
+  .brand span{display:block;font-size:12.5px;font-weight:500;color:var(--muted);margin-top:1px}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:22px 0 0}
+  .lead{
+    margin:0;font-size:17px;font-weight:600;line-height:1.75;color:#1B2B3A;
+  }
+  .actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    height:60px;border-radius:15px;text-decoration:none;
+    font-size:18px;font-weight:800;color:#fff;
+    box-shadow:0 6px 16px rgba(11,99,176,.20);
+    transition:transform .12s ease;
+  }
+  .btn svg{width:21px;height:21px;flex:0 0 21px}
+  .btn:active{transform:translateY(1px)}
+  .btn-call{background:var(--blue)}
+  .btn-wa{background:var(--wa);box-shadow:0 6px 16px rgba(27,158,75,.20)}
+  .under-btn{
+    margin:10px 0 0;font-size:13px;color:var(--muted);text-align:center;
+  }
+  .phone-line{margin:8px 0 0;text-align:center;font-size:15px;font-weight:800}
+  .phone-line a{color:var(--blue-dark);text-decoration:none;letter-spacing:.4px}
+
+  /* ---------- Sections ---------- */
+  section{margin-top:26px}
+  h2{
+    margin:0 0 10px;font-size:16px;font-weight:800;color:var(--ink);
+    display:flex;align-items:center;gap:8px;
+  }
+  h2::before{
+    content:"";width:4px;height:16px;border-radius:2px;background:var(--blue);
+    display:inline-block;
+  }
+
+  .card{
+    background:var(--blue-50);border:1px solid var(--blue-line);
+    border-radius:16px;padding:16px 16px 6px;
+  }
+  .list{list-style:none;margin:0;padding:0}
+  .list li{
+    position:relative;padding-right:28px;margin-bottom:12px;font-size:15px;line-height:1.7;color:#22333F;
+  }
+  .list li svg{
+    position:absolute;right:0;top:5px;width:18px;height:18px;color:var(--blue);
+  }
+
+  /* ---------- Price ---------- */
+  .price{
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+    background:#fff;border:1.5px solid var(--blue-line);border-radius:16px;
+    padding:15px 16px;
+  }
+  .price .k{font-size:13px;color:var(--muted);margin:0}
+  .price .v{font-size:17px;font-weight:800;margin:2px 0 0;color:var(--ink)}
+  .price .q{
+    text-align:center;background:var(--blue-50);border-radius:12px;
+    padding:9px 14px;white-space:nowrap;
+  }
+  .price .q .k{color:var(--blue-dark)}
+  .price .q .v{color:var(--blue);font-size:16px}
+  .note{margin:9px 2px 0;font-size:12.5px;color:var(--muted)}
+
+  /* ---------- Chips ---------- */
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin:0;padding:0;list-style:none}
+  .chips li{
+    background:var(--blue-50);border:1px solid var(--blue-line);color:var(--blue-dark);
+    font-size:14px;font-weight:600;border-radius:999px;padding:7px 15px;line-height:1.5;
+  }
+
+  /* ---------- Photo placeholder ---------- */
+  .photo{
+    position:relative;border-radius:16px;overflow:hidden;
+    border:1.5px dashed #B9D3EA;background:
+      repeating-linear-gradient(45deg,#F7FAFD 0 10px,#F1F7FC 10px 20px);
+    aspect-ratio:4/3;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+    text-align:center;padding:16px;
+  }
+  .photo svg{width:46px;height:46px;color:#7FA9CD}
+  .photo p{margin:0;font-size:14px;font-weight:700;color:#4A6B87}
+  .photo small{font-size:12px;color:#7C93A8;font-weight:500}
+
+  /* ---------- Hours ---------- */
+  .hours{
+    display:flex;align-items:center;gap:13px;
+    border:1px solid var(--line);border-radius:16px;padding:15px 16px;background:#fff;
+  }
+  .hours .ico{
+    width:40px;height:40px;flex:0 0 40px;border-radius:11px;background:var(--blue-50);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .hours .ico svg{width:20px;height:20px;color:var(--blue)}
+  .hours p{margin:0;font-size:15px;font-weight:700}
+  .hours small{display:block;font-size:12.5px;font-weight:500;color:var(--muted);margin-top:1px}
+
+  /* ---------- Footer ---------- */
+  footer{margin-top:28px;border-top:1px solid var(--line);padding:18px 0 26px;text-align:center}
+  footer p{margin:0;font-size:14px;font-weight:700;color:var(--ink)}
+  footer small{display:block;margin-top:4px;font-size:12px;color:var(--muted)}
+
+  @media (max-width:359px){
+    .btn{font-size:16px;height:56px}
+    .price{flex-direction:column;align-items:stretch;gap:10px}
+    .price .q{text-align:right}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3.2c3.2 3.6 5.4 6.4 5.4 9.2a5.4 5.4 0 0 1-10.8 0c0-2.8 2.2-5.6 5.4-9.2Z"/>
+          <path d="M9.6 13.2a2.6 2.6 0 0 0 2.6 2.6"/>
+        </svg>
+      </div>
+      <div>
+        <h1>مؤسسة ... لتوصيل المياه</h1>
+        <span>مياه شرب نقية — خدمة توصيل</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section class="hero">
+      <p class="lead">توصيل مياه شرب نقية — الدمام والخبر والقطيف والأحساء والمدن الصناعية</p>
+
+      <div class="actions">
+        <a class="btn btn-call" href="tel:+201094054650" aria-label="اتصل الآن">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6.6 3.5h3l1.5 3.8-2 1.4a11.5 11.5 0 0 0 5.7 5.7l1.4-2 3.8 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/>
+          </svg>
+          اتصل الآن
+        </a>
+        <a class="btn btn-wa" href="https://wa.me/201094054650" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.84 9.84 0 0 0 4.68 1.2h.01c5.43 0 9.84-4.4 9.84-9.84S17.47 2 12.04 2Zm0 17.98h-.01a8.2 8.2 0 0 1-4.16-1.14l-.3-.18-3.1.81.83-3.02-.2-.31a8.15 8.15 0 0 1-1.25-4.3c0-4.51 3.67-8.18 8.19-8.18a8.18 8.18 0 0 1 0 16.36Zm4.5-6.13c-.25-.12-1.46-.72-1.68-.8-.23-.09-.39-.13-.55.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.13-1.04-.39-1.98-1.23-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.13-.55-1.33-.75-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.73 2.65 4.2 3.71.59.25 1.05.4 1.4.52.6.19 1.14.16 1.57.1.48-.07 1.48-.6 1.69-1.19.21-.58.21-1.08.15-1.19-.06-.1-.23-.17-.48-.29Z"/>
+          </svg>
+          واتساب
+        </a>
+      </div>
+      <p class="under-btn">اتصال مباشر أو رسالة واتساب — نرد خلال دقائق</p>
+      <p class="phone-line"><a href="tel:+201094054650" dir="ltr">+20 109 405 4650</a></p>
+    </section>
+
+    <section>
+      <h2>خدمتنا</h2>
+      <div class="card">
+        <ul class="list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            مياه شرب نقية تُعالَج وتُعبّأ في محطتنا وفق معايير السلامة والجودة.
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            توصيل إلى المنازل والمباني والمنشآت التجارية.
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            توصيل في نفس اليوم داخل نطاق الخدمة.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>الصهريج والسعر</h2>
+      <div class="price">
+        <div>
+          <p class="k">حجم الصهريج</p>
+          <p class="v">١٨٠٠٠ لتر</p>
+        </div>
+        <div class="q">
+          <p class="k">السعر</p>
+          <p class="v">اطلب عرض سعر</p>
+        </div>
+      </div>
+      <p class="note">الأسعار حسب المنطقة وحجم الطلب، ويتم تأكيدها قبل التوصيل.</p>
+    </section>
+
+    <section>
+      <h2>مناطق التغطية</h2>
+      <ul class="chips">
+        <li>الدمام</li>
+        <li>الخبر</li>
+        <li>القطيف</li>
+        <li>الأحساء</li>
+        <li>المدن الصناعية الأولى</li>
+        <li>المدن الصناعية الثانية</li>
+        <li>المدن الصناعية الثالثة</li>
+      </ul>
+    </section>
+
+    <!-- PHOTO BLOCK: استبدل هذا البلوك بصورة حقيقية للصهريج -->
+    <section>
+      <div class="photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 16V7.5A1.5 1.5 0 0 1 4.5 6H15l4 4.5V16"/>
+          <circle cx="7.5" cy="17.5" r="1.8"/>
+          <circle cx="16.5" cy="17.5" r="1.8"/>
+          <path d="M3 16h1.7M10.3 16h4.4M19.3 16H21"/>
+        </svg>
+        <p>مساحة صورة الصهريج</p>
+        <small>صورة واضحة للصهريج أثناء التوصيل</small>
+      </div>
+    </section>
+
+    <section>
+      <h2>ساعات العمل</h2>
+      <div class="hours">
+        <div class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="8.5"/>
+            <path d="M12 7.5V12l3 1.8"/>
+          </svg>
+        </div>
+        <div>
+          <p>يوميًا: ٦:٠٠ صباحًا — ١٠:٠٠ مساءً</p>
+          <small>يمكن استقبال طلبات واتساب خارج هذه الأوقات</small>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>مؤسسة ... لتوصيل المياه</p>
+    <small>توصيل مياه شرب نقية — الدمام والمنطقة الشرقية</small>
+  </div>
+</footer>
+
+</body>
+</html>
